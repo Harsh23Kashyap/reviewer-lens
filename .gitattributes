@@ -1,0 +1,2 @@
+# Keep the acquired font notices byte-identical to their licensed release files.
+website/fonts/**/OFL.txt -text
