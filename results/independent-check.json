@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "case_checks": 580,
+  "exact_pair_checks": 18410,
+  "independent_training_grid_checks": 175,
+  "bootstrap_contrasts_recomputed": 3,
+  "source_hashes_checked": true,
+  "scope": "Independent Fraction ranks/costs/grid fits/queues/conditional bootstrap from released numerical inputs. No new neural inference, human feedback or global assignment proof."
+}

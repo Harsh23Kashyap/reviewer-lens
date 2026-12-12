@@ -1,0 +1,139 @@
+{
+  "state": "complete",
+  "reviewers": 58,
+  "annotations": 477,
+  "profile_cases": 580,
+  "pairs_including_expertise_ties": 18410,
+  "losses": {
+    "mixture": 0.2250613102884503,
+    "selected_single": 0.22147611818287982,
+    "equal": 0.2167055938339367,
+    "spector2_max": 0.22147611818287982,
+    "specter_mfr": 0.23838607964498423,
+    "tpms": 0.28105804040639965,
+    "acl": 0.2957725096344739
+  },
+  "primary_mixture_minus_training_selected_single": {
+    "estimate": 0.0035851921055704778,
+    "conditional_reviewer_bootstrap95": [
+      -0.010130860343562831,
+      0.01903946965208353
+    ]
+  },
+  "mixture_minus_fixed_specter2max": {
+    "estimate": 0.0035851921055704778,
+    "conditional_reviewer_bootstrap95": [
+      -0.010130860343562831,
+      0.01903946965208353
+    ]
+  },
+  "reviewer_loss_improved": 24,
+  "reviewer_loss_worse": 21,
+  "reviewer_loss_tied": 13,
+  "oracle_queue_remaining_losses": {
+    "disagreement_10": 0.18398925610183348,
+    "disagreement_20": 0.15576316711432908,
+    "disagreement_40": 0.09956790844330259,
+    "single_margin_10": 0.1887831367511386,
+    "single_margin_20": 0.1598738759780451,
+    "single_margin_40": 0.10457199579586593,
+    "hash_10": 0.19996496554945697,
+    "hash_20": 0.1782436062127759,
+    "hash_40": 0.13342286581805443
+  },
+  "secondary_disagreement_minus_single_margin_at20": {
+    "estimate": -0.004110708863715987,
+    "conditional_reviewer_bootstrap95": [
+      -0.015039377046480798,
+      0.0067255146062382126
+    ]
+  },
+  "resolution": {
+    "mixture": {
+      "easy": {
+        "correct": 2287,
+        "total": 2610,
+        "ties": 4
+      },
+      "hard": {
+        "correct": 2572,
+        "total": 4170,
+        "ties": 117
+      }
+    },
+    "selected_single": {
+      "easy": {
+        "correct": 2321,
+        "total": 2610,
+        "ties": 0
+      },
+      "hard": {
+        "correct": 2530,
+        "total": 4170,
+        "ties": 0
+      }
+    },
+    "equal": {
+      "easy": {
+        "correct": 2297,
+        "total": 2610,
+        "ties": 35
+      },
+      "hard": {
+        "correct": 2621,
+        "total": 4170,
+        "ties": 123
+      }
+    },
+    "spector2_max": {
+      "easy": {
+        "correct": 2321,
+        "total": 2610,
+        "ties": 0
+      },
+      "hard": {
+        "correct": 2530,
+        "total": 4170,
+        "ties": 0
+      }
+    },
+    "specter_mfr": {
+      "easy": {
+        "correct": 2294,
+        "total": 2610,
+        "ties": 0
+      },
+      "hard": {
+        "correct": 2502,
+        "total": 4170,
+        "ties": 0
+      }
+    },
+    "tpms": {
+      "easy": {
+        "correct": 2089,
+        "total": 2610,
+        "ties": 0
+      },
+      "hard": {
+        "correct": 2593,
+        "total": 4170,
+        "ties": 0
+      }
+    },
+    "acl": {
+      "easy": {
+        "correct": 2048,
+        "total": 2610,
+        "ties": 0
+      },
+      "hard": {
+        "correct": 2573,
+        "total": 4170,
+        "ties": 0
+      }
+    }
+  },
+  "source_metric_comparisons": 40,
+  "scope": "Released numerical scores, not new model inference. Cross-fitted rank aggregation on sparse self-reported expertise. Oracle queue correction is a ceiling, not actual human work or globally repaired ranking."
+}
