@@ -30,4 +30,4 @@ Bootstrap resamples keep each reviewer's ten profile versions together. Fitted w
 
 The paper and source have some filtering and top-k reporting differences. Our cohort is explicitly all 58 reviewers and all 477 released annotations with complete coverage in the four selected score families. We do not silently remove records to match rounded published table values. We preserve the paper's half-loss convention for predicted ties and its distinct easy/hard accuracy convention.
 
-Website/native/deployment checks are separate from scientific completion and are not yet complete. No email or other outreach has been sent.
+Local website/native checks are complete, including all58 reviewer selectors, ten profile versions, all nine queue/budget settings, actual note persistence/Undo/export, real404/retry,390px phone, enlarged text and keyboard skip access. Publication evidence is recorded separately. No email or other outreach has been sent.
