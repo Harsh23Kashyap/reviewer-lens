@@ -1,0 +1,17 @@
+{
+  "stage": "prospective_before_first_loss_or_weight_fit",
+  "files": {
+    "PROTOCOL.md": "7c46972a4888091a8471ca92c1fac0805df3c329c98930c27dae8905f5e74ed0",
+    "PAPER_NOTES.md": "cac29ff5c6135f17b47a696ab9295689a44de627d3fb391ff90a7a68a9ce9061",
+    "prepare.py": "8d483f109bac9a7508076dc4b142020544d25a7c52ab7971c061dd4319140840",
+    "study.py": "bccc6b260ada8a9477486f8194e4ca76517354eaf5e42930368e8c05af51ebb2",
+    "check_study.py": "7be35b36dac9418577a12af8ad25e88946fb3df41e35205e7048d7a0dc8a8ff4",
+    "requirements.txt": "7242524339a9388141e1383e79b66ac2fd4b82276448eae06b8fa428192ccd1f",
+    "SOURCE_MANIFEST.json": "f4ba8a02d065255c6b62a9feb4229b4e106b7b0c85521e68c985fd18172cfd4a",
+    "inputs/reviewer-scores.json": "1b34be6014d7d60247263a8fb08f7789546406e3a7c5d9c238d882f267d7dd99"
+  },
+  "grid_points": 35,
+  "reviewers": 58,
+  "annotations": 477,
+  "folds": 5
+}
